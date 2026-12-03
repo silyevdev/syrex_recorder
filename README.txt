@@ -94,4 +94,4 @@ Peyda typography, and a real-time frosted-glass Game Performance HUD.
   fonts/          Bundled 7-weight Peyda font family (Light through Black)
   assets/         Bundled 3D UI icon assets
   README.txt      This documentation file
-  screenshots/         Bundled App UI screenshots
+  screenshots/    Bundled App UI screenshots
