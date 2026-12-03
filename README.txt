@@ -12,41 +12,41 @@ Peyda typography, and a real-time frosted-glass Game Performance HUD.
 --------------------------------------------------------------------------------
 
 [Video Capture & Recording]
-  [x] Capture modes: Full Display (multi-monitor), Specific Window / Game,
-      and Custom Screen Region with a semi-transparent crop frame
-  [x] Hardware-accelerated encoding: NVIDIA NVENC (h264_nvenc), AMD AMF
-      (h264_amf), Intel Quick Sync (h264_qsv), plus CPU fallback (libx264)
-  [x] Quick resolution & FPS toggles: 480p / 720p / 1080p at 30 / 60 / 120 FPS
-  [x] Output formats: MP4 (most compatible) & MKV (safe against crash/power loss)
-  [x] Accurate BT.709 video color space
-  [x] Pause / Resume recording with automatic final merge
-  [x] Optional pre-record countdown & mouse cursor visibility toggle
-  [x] Global Start/Stop hotkey (default: F9) that works inside fullscreen games
-      without stealing focus, with automatic conflict fallback
+  ✔ Capture modes: Full Display (multi-monitor), Specific Window / Game,
+    and Custom Screen Region with a semi-transparent crop frame
+  ✔ Hardware-accelerated encoding: NVIDIA NVENC (h264_nvenc), AMD AMF
+    (h264_amf), Intel Quick Sync (h264_qsv), plus CPU fallback (libx264)
+  ✔ Quick resolution & FPS toggles: 480p / 720p / 1080p at 30 / 60 / 120 FPS
+  ✔ Output formats: MP4 (most compatible) & MKV (safe against crash/power loss)
+  ✔ Accurate BT.709 video color space
+  ✔ Pause / Resume recording with automatic final merge
+  ✔ Optional pre-record countdown & mouse cursor visibility toggle
+  ✔ Global Start/Stop hotkey (default: F9) that works inside fullscreen games
+    without stealing focus, with automatic conflict fallback
 
 [Audio Recording]
-  [x] System Audio capture via Windows WASAPI loopback
-  [x] Per-App / Game Audio isolated recording
-  [x] Simultaneous Microphone capture with adjustable audio quality
+  ✔ System Audio capture via Windows WASAPI loopback
+  ✔ Per-App / Game Audio isolated recording
+  ✔ Simultaneous Microphone capture with adjustable audio quality
 
 [Frosted-Glass Game Performance HUD]
-  [x] Live GPU metrics: usage %, temperature (°C), VRAM, fan speed (% & RPM)
-  [x] Live CPU metrics: usage %, temperature (°C), fan speed (% & RPM)
-  [x] Live RAM usage (GB & %)
-  [x] Multi-backend telemetry engine: AMD ADL (OD6 / ODN / OD5 + MaxRPM),
-      NVIDIA NVML (+ nvidia-smi), Windows PDH, HWiNFO64 Shared Memory,
-      LibreHardwareMonitor / OpenHardwareMonitor WMI, and Win32_Fan fallback
-  [x] 3 minimal HUD styles: Top-Center Bar, Full Glass Card, Compact Mini Card
-  [x] 5 icon-based screen positions (Bottom-Left, Top-Left, Top-Center,
-      Top-Right, Bottom-Right) + free mouse drag anywhere across monitors
-  [x] Screenshot & video capture visibility option + Lock HUD (click-through)
-  [x] Live HUD Preview button to test and position before recording
+  ✔ Live GPU metrics: usage %, temperature (°C), VRAM, fan speed (% & RPM)
+  ✔ Live CPU metrics: usage %, temperature (°C), fan speed (% & RPM)
+  ✔ Live RAM usage (GB & %)
+  ✔ Multi-backend telemetry engine: AMD ADL (OD6 / ODN / OD5 + MaxRPM),
+    NVIDIA NVML (+ nvidia-smi), Windows PDH, HWiNFO64 Shared Memory,
+    LibreHardwareMonitor / OpenHardwareMonitor WMI, and Win32_Fan fallback
+  ✔ 3 minimal HUD styles: Top-Center Bar, Full Glass Card, Compact Mini Card
+  ✔ 5 icon-based screen positions (Bottom-Left, Top-Left, Top-Center,
+    Top-Right, Bottom-Right) + free mouse drag anywhere across monitors
+  ✔ Screenshot & video capture visibility option + Lock HUD (click-through)
+  ✔ Live HUD Preview button to test and position before recording
 
 [Interface & Customization]
-  [x] Frameless neon UI with Dark & Light modes and 5 accent themes
-      (Violet, Cyber, Ocean, Wine, Amber)
-  [x] Live English (LTR) / Persian (RTL) switching with 7 bundled Peyda fonts
-      (no manual font installation needed)
+  ✔ Frameless neon UI with Dark & Light modes and 5 accent themes
+    (Violet, Cyber, Ocean, Wine, Amber)
+  ✔ Live English (LTR) / Persian (RTL) switching with 7 bundled Peyda fonts
+    (no manual font installation needed)
 
 
 --------------------------------------------------------------------------------
